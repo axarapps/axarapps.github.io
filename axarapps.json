@@ -144,6 +144,13 @@
           "description": "Flip gravity and thread the gates.",
           "playstore_url": "https://play.google.com/store/apps/details?id=com.axar.flip",
           "icon_url": "https://axarapps.github.io/catalog/icons/com.axar.flip.png"
+        },
+        {
+          "package": "com.axar.blitzempire",
+          "name": "Blitz Empire: Conquest Game",
+          "description": "Real-time conquest with friends or bots. 4 to 6 empires. Free, no ads.",
+          "playstore_url": "https://play.google.com/store/apps/details?id=com.axar.blitzempire",
+          "icon_url": "https://axarapps.github.io/catalog/icons/com.axar.blitzempire.png"
         }
       ]
     },
